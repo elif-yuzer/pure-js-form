@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Form</title>
+    <script src="./app.js" defer></script>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <form id="basvuruForm" action="">
+    <div class="form-container">
+      <div class="input-group">
+        <h3 class="group-title">Personal Information</h3>
+        <div class="personal-information">
+          <div class="input-box">
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="John"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <label for="lastname">Lastname:</label>
+            <input
+              type="text"
+              name="lastname"
+              id="lastname"
+              placeholder="Doe"
+              required
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <h3 class="group-title">Demographics</h3>
+        <div class="personal-information">
+          <div class="input-box">
+            <label for="birthdate">Date of Birth:</label>
+            <input type="date" id="birthdate" name="birthdate" required />
+          </div>
+          <div class="input-box">
+            <label>Gender:</label>
+            <div class="radio-wrapper">
+              <label class="radio-label">
+                <input type="radio" name="gender" value="female" /> Female
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="male" /> Male
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="other" /> Prefer not to
+                say
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <h3 class="group-title">Contact Information</h3>
+        <div class="personal-information">
+          <div class="input-box">
+            <label for="email">Email Address:</label>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="example@gmail.com"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <label for="tel">Phone Number:</label>
+            <input
+              type="tel"
+              name="tel"
+              id="tel"
+              pattern="^\+?[0-9]{10,15}$"
+              placeholder="+90 555 123 45 67"
+              required
+            />
+          </div>
+          <div class="input-box full-width">
+            <label for="address">Address:</label>
+            <textarea
+              id="adres"
+              name="adres"
+              rows="3"
+              placeholder="Full address..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <h3 class="group-title">Education & Skills</h3>
+        <div class="personal-information">
+          <div class="input-box">
+            <label for="education">Education Level:</label>
+            <select id="education" name="education" required>
+              <option value="" selected disabled>Select...</option>
+              <option value="highschool">High School</option>
+              <option value="university">University</option>
+              <option value="master">Master's Degree</option>
+              <option value="phd">PhD</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label for="program">Applied Program:</label>
+            <select id="program" name="program" required>
+              <option value="" selected disabled>Select...</option>
+              <option value="cs">Computer Engineering</option>
+              <option value="ee">Electrical Engineering</option>
+              <option value="business">Business</option>
+              <option value="law">Law</option>
+            </select>
+          </div>
+
+          <div class="input-box full-width">
+            <label>Certificates & Skills:</label>
+            <div class="checkbox-wrapper">
+              <label class="checkbox-label">
+                <input type="checkbox" name="skills" value="Python" /> Python
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="skills" value="HTMLCSS" /> HTML &
+                CSS
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="skills" value="JS" /> JavaScript
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="skills" value="SQL" /> SQL
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <h3 class="group-title">Additional Information</h3>
+        <div class="personal-information">
+          <div class="input-box">
+            <label for="hobi">Hobbies:</label>
+            <select id="hobi" name="hobi">
+              <option value="" selected disabled>Select a hobby...</option>
+              <option value="swimming">Swimming</option>
+              <option value="tennis">Tennis</option>
+              <option value="painting">Painting</option>
+              <option value="theater">Theater</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label for="resim">Upload Photo:</label>
+            <input type="file" name="resim" id="resim" accept="image/*" />
+          </div>
+
+          <div class="input-box full-width">
+            <label for="mesaj">Additional Notes:</label>
+            <textarea
+              name="mesaj"
+              id="mesaj"
+              rows="4"
+              placeholder="Any special skills or notes..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="submit-container">
+        <button type="submit" class="btn-gonder">Submit Application</button>
+      </div>
+    </div>
+  </form>
+</html>
